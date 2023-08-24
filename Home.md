@@ -13,8 +13,14 @@ git submodule add https://github.com/hilbix/tracbacklinkplugin.git
 ( cd tracbacklinkplugin && python3 setup.py bdist_egg )
 
 ln -s tracbacklinkplugin/dist/*.egg my-trac/plugins/
+```
 
-trac-admin my-trac backlink
+Enable it in admin view
+
+```
+trac-admin my-trac upgrade
+trac-admin my-trac wiki upgrade
+trac-admin my-trac backlink sync
 ```
 
 This also includes a patch for <https://trac-hacks.org/ticket/13589>
