@@ -1,7 +1,7 @@
-https://trac-hacks.org/wiki/TracBackLinkPlugin for Ubuntu 22.04.3 LTS
+<https://trac-hacks.org/wiki/TracBackLinkPlugin> for Ubuntu 22.04.3 LTS
 
 See also:
-- https://github.com/hilbix/tracdbftsplugin/wiki
+- <https://github.com/hilbix/tracdbftsplugin/wiki>
 
 
 # Usage
@@ -14,4 +14,4 @@ trac-admin initenv my-trac
 ln -s tracbacklinkplugin/dist/*.egg my-trac/plugins/
 ```
 
-This also includes a patch for https://trac-hacks.org/ticket/13589
+This also includes a patch for <https://trac-hacks.org/ticket/13589>
