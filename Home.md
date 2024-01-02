@@ -12,7 +12,7 @@ trac-admin my-trac initenv
 git submodule add https://github.com/hilbix/tracbacklinkplugin.git
 ( cd tracbacklinkplugin && python3 setup.py bdist_egg )
 
-ln -s tracbacklinkplugin/dist/*.egg my-trac/plugins/
+ln -s --relative tracbacklinkplugin/dist/*.egg my-trac/plugins/
 ```
 
 Enable it in admin view
